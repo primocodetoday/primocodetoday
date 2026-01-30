@@ -39,6 +39,8 @@ I'm a passionate full-stack developer with a strong focus on the JavaScript ecos
 [![Bitbucket Pipelines](https://img.shields.io/badge/Bitbucket_Pipelines-0052CC?logo=bitbucket&logoColor=white)](#)
 [![Microsoft Azure](https://custom-icon-badges.demolab.com/badge/Microsoft%20Azure-0089D6?logo=msazure&logoColor=white)](#)
 
+[![wakatime](https://wakatime.com/badge/user/007d7d1f-8984-40f5-98ce-7ce206f3569b.svg)](#)
+
 ### ⚙️ GitHub Analytics
 
 <div align="center">
@@ -48,11 +50,11 @@ I'm a passionate full-stack developer with a strong focus on the JavaScript ecos
     <!-- <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=primocodetoday&theme=algolia" alt="primocodetoday" /> -->
   </a>
 </div>
-<div align="center">
+<!-- <div align="center">
   <b style="color:blue; margin-top: 10px;">Waka stats</b>
 </div>
 <div align="center" style="margin-top: 10px;">
   <a href="https://wakatime.com/@Primoza">
     <img align="center" src="https://github-readme-stats.vercel.app/api/wakatime?username=@Primoza&theme=algolia&layout=compact&langs_count=15" />
   </a>
-</div>
+</div> -->
