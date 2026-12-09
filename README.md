@@ -16,7 +16,7 @@ I work at [Symfonia](https://symfonia.pl/), building ERP and accounting applicat
 
 #### Backend
 
-![PHP](https://img.shields.io/badge/Php-%23777BB4.svg?&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/Php-%23777BB4.svg?&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?logo=laravel&logoColor=white) ![Nest.js](https://img.shields.io/badge/Nest.js-E0234E?logo=nestjs&logoColor=white)
 
 #### Testing
 
