@@ -41,8 +41,7 @@ I build web applications with React and Vue.js, and I work with PHP and Laravel 
 
 <div align="center">
   <a href="https://github.com/primocodetoday">
-    <img height="180em" src="https://github-stats-extended.vercel.app/api?username=primocodetoday&show_icons=true&theme=algolia&include_all_commits=true&count_private=true" />
     <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=primocodetoday&layout=compact&theme=algolia" />
-    <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=primocodetoday&theme=algolia" alt="primocodetoday" />
+    <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=primocodetoday&theme=algolia" alt="primocodetoday" />
   </a>
 </div>
