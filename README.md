@@ -24,7 +24,7 @@ I work at [Symfonia](https://symfonia.pl/), building ERP and accounting applicat
 
 #### Tools & DevOps
 
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff) ![ESLint](https://img.shields.io/badge/-ESLint-333333?style=flat&logo=eslint) ![Prettier](https://img.shields.io/badge/-Prettier-333333?style=flat&logo=prettier) ![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=fff) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff) ![Jira](https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=fff) ![Bitbucket Pipelines](https://img.shields.io/badge/Bitbucket_Pipelines-0052CC?logo=bitbucket&logoColor=white) ![Microsoft Azure](https://custom-icon-badges.demolab.com/badge/Microsoft%20Azure-0089D6?logo=msazure&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff) ![ESLint](https://img.shields.io/badge/-ESLint-333333?style=flat&logo=eslint) ![Prettier](https://img.shields.io/badge/-Prettier-333333?style=flat&logo=prettier) ![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=fff) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff) ![Microsoft Azure](https://custom-icon-badges.demolab.com/badge/Microsoft%20Azure-0089D6?logo=msazure&logoColor=white)
 
 [![wakatime](https://wakatime.com/badge/user/007d7d1f-8984-40f5-98ce-7ce206f3569b.svg)](#)
 
