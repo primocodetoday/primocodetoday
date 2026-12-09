@@ -6,8 +6,7 @@ I build web applications with React and Vue.js, and I work with PHP and Laravel 
 
 - 🔭 I'm currently working at [Symfonia](https://symfonia.pl/), developing applications for ERP systems and accounting.
 - I have experience in managing development teams.
-- I have finished an AI development course by [AI Devs](https://www.aidevs.pl/).
-- I have finished the [10xDevs](https://www.10xdevs.pl/) course.
+- AI Development: completed [AI Devs](https://www.aidevs.pl/) and [10xDevs](https://www.10xdevs.pl/).
 - 🔁 I organize my work using Jira and Trello.
 - 📫 You can reach me on [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/sebastianbieluczyk/)
 
